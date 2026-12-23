@@ -14,35 +14,44 @@
 
 ---
 
-## 👋 About Me
+## 01 / A LITTLE ABOUT ME
 
-I'm a **Computer Science student** interested in software development, AI/ML, and building real-world projects.
+Computer Science student exploring **software development and AI/ML**. I like learning by building: getting the fundamentals right, then using them in projects with real workflows and real users in mind.
 
-Right now, I'm strengthening my programming and problem-solving skills while learning how software works under the hood. I enjoy turning what I learn into hands-on projects.
+---
 
-## 🌱 What I'm Learning
+## 02 / MY TOOLKIT
 
-- Programming and problem solving
-- Data structures and algorithms
-- AI and machine learning
-- Full-stack development
-- Git and GitHub
+<table>
+<tr>
+<td width="33%" valign="top">
+<strong>LANGUAGES & FOUNDATIONS</strong><br><br>
+<img src="https://skillicons.dev/icons?i=java,python,js,ts,html,css&perline=3" alt="Java, Python, JavaScript, TypeScript, HTML, and CSS" />
+</td>
+<td width="33%" valign="top">
+<strong>WEB & DATA</strong><br><br>
+<img src="https://skillicons.dev/icons?i=react,nextjs,postgres,tailwind&perline=3" alt="React, Next.js, PostgreSQL, and Tailwind CSS" />
+</td>
+<td width="33%" valign="top">
+<strong>BUILD & COLLABORATE</strong><br><br>
+<img src="https://skillicons.dev/icons?i=git,github&perline=3" alt="Git and GitHub" /><br><br>
+Currently learning: data structures, algorithms, AI/ML, and full-stack development.
+</td>
+</tr>
+</table>
 
-## 🧰 Tech Stack
+---
 
-<p>
-<img src="https://skillicons.dev/icons?i=java,python,js,ts,react,nextjs,postgres,html,css,git,github&perline=6" alt="Java, Python, JavaScript, TypeScript, React, Next.js, PostgreSQL, HTML, CSS, Git, and GitHub" />
-</p>
-
-## 🚀 Featured Project
+## 03 / IN PROGRESS
 
 ### Mall Tenant Management System
 
-A real-world project focused on **mall tenant management and payment tracking**, with tenant records, payment history, payment-proof handling, and separate workflows for admins and tenants.
+A project for managing mall tenants and payment tracking, including tenant records, payment history, proof uploads, and separate admin and tenant workflows.
 
-<p>
+**Built with**  
 <img src="https://skillicons.dev/icons?i=nextjs,typescript,react,postgres,tailwind,git&perline=6" alt="Next.js, TypeScript, React, PostgreSQL, Tailwind CSS, and Git" />
-</p>
+
+---
 
 ## 📊 GitHub Activity
 

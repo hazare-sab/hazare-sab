@@ -62,9 +62,16 @@ A project for managing mall tenants and payment tracking, including tenant recor
 
 <br><br>
 
-<a href="https://github.com/hazare-sab">
-<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=hazare-sab&theme=github-compact&hide_border=true&area=true" alt="Hazare's GitHub activity graph" />
-</a>
+### Activity Breakdown
+
+<!-- Replace the four zero values below with your counts:
+     commits, code reviews, issues, pull requests.
+     Keep the values in that same order. -->
+
+<img
+  src="https://quickchart.io/chart?width=700&height=360&c={type:'radar',data:{labels:['Commits','Code%20reviews','Issues','Pull%20requests'],datasets:[{data:[0,0,0,0],backgroundColor:'rgba(57,211,83,0.25)',borderColor:'%2339d353',pointBackgroundColor:'%2339d353',pointRadius:5,borderWidth:2}]},options:{plugins:{legend:{display:false}},scales:{r:{beginAtZero:true,ticks:{display:false},grid:{color:'%23303b45'},angleLines:{color:'%23303b45'},pointLabels:{color:'%23c9d1d9',font:{size:14}}}}}}"
+  alt="Radar chart showing commits, code reviews, issues, and pull requests"
+/>
 
 <br>
 

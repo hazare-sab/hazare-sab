@@ -60,6 +60,12 @@ A project for managing mall tenants and payment tracking, including tenant recor
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=hazare-sab&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats" />
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hazare-sab&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
 
+<br><br>
+
+<a href="https://github.com/hazare-sab">
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=hazare-sab&theme=github-compact&hide_border=true&area=true" alt="Hazare's GitHub activity graph" />
+</a>
+
 <br>
 
 <img src="https://streak-stats.demolab.com?user=hazare-sab&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
